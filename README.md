@@ -13,6 +13,6 @@ Textures, menu art, fighter portraits and sounds for
 ## Credits
 
 - Announcer voice and impact sounds: [Kenney](https://www.kenney.nl) (CC0).
-- Menu background, sky, floor and wall textures were made with an AI image generator.
+- Hero pictures, menu background, sky, floor and wall textures were made with an AI image generator.
 - The fighter cards show characters from [Adobe Mixamo](https://www.mixamo.com). The 3D files are not in this
   repository, because Adobe does not allow them to be shared publicly.
